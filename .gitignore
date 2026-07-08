@@ -1,0 +1,10 @@
+# Local working artifacts — never committed
+build/
+runs/
+exports/
+data/
+*.log
+.venv/
+__pycache__/
+.DS_Store
+Thumbs.db
